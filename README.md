@@ -1,8 +1,11 @@
 # QGIS Desktop GIS Projects
 
 **Student:** Molly Kerwick
+
 **Course:** GIST 604B – Open Source GIS
+
 **Module:** Module 2: QGIS Desktop GIS Projects
+
 **University of Arizona**
 
 ## Project Description
@@ -29,4 +32,29 @@
 - How to open the map]
 
 ## Repository Structure
-[Brief description of folders and key files]
+
+    .
+    ├── outputs/
+    │   ├── basic_raster_styling_and_analysis_kerwick.png
+    │   ├── basic_vector_styling_kerwick.png
+    |   ├── creating_heatmaps_kerwick.png
+    |   ├── importing_spreadsheets_or_csv_files_kerwick.png
+    |   ├── making_a_map_kerwick.png
+    |   ├── performing_spatial_joins_kerwick.png
+    |   ├── performing_spatial_queries_kerwick.png
+    |   ├── performing_table_joins_kerwick.png
+    |   ├── working_with_attributes_kerwick.png
+    |   └── working_with_projections_kerwick.png    
+    ├── projects/
+    │   ├── basic_raster_styling_and_analysis_kerwick.qgz
+    │   ├── basic_vector_styling_kerwick.qgz
+    |   ├── creating_heatmaps_kerwick.qgz
+    |   ├── importing_spreadsheets_or_csv_files_kerwick.qgz
+    |   ├── making_a_map_kerwick.qgz
+    |   ├── performing_spatial_joins_kerwick.qgz
+    |   ├── performing_spatial_queries_kerwick.qgz
+    |   ├── performing_table_joins_kerwick.qgz
+    |   ├── working_with_attributes_kerwick.qgz
+    |   └── working_with_projections_kerwick.qgz 
+    ├── LICENSE
+    └── README.md
