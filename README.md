@@ -16,7 +16,11 @@
 - Windows 11
 
 ## What I Did
-[3–5 bullet points summarizing the key tasks completed in this assignment.]
+- Analyzing vector and raster data from different filetypes (csv, qgz, shp)
+- Transforming and projecting coordinate systems for distance analysis like buffers and heatmaps
+- Spatial analysis including spatial joins, table joins, and spatial queries
+- Advanced map visualization and styling for comprehension and aesthetic
+- Exploring the QGIS processing toolbox including raster data subtraction and kernel density heatmaps
 
 ## How to View / Run
 [Instructions for viewing the project. For example:
@@ -26,37 +30,3 @@
 
 ## Repository Structure
 [Brief description of folders and key files]
-B) General Cleanup
-Remove any unnecessary or temporary files
-Ensure all files are committed and pushed
-Add or verify repository description and topics in the About section (gear icon ⚙️)
-
-
-- [Making a Map](https://www.qgistutorials.com/en/docs/3/making_a_map.html)
-- [Working with Projections](https://www.qgistutorials.com/en/docs/3/working_with_projections.html)
-- [Working with Attributes](https://www.qgistutorials.com/en/docs/3/working_with_attributes.html)
-- [Importing Spreadsheets or CSV files](https://www.qgistutorials.com/en/docs/3/importing_spreadsheets_csv.html)
-- [Basic Vector Styling](https://www.qgistutorials.com/en/docs/3/basic_vector_styling.html)
-- [Basic Raster Styling and Analysis](https://www.qgistutorials.com/en/docs/3/raster_styling_and_analysis.html)
-- [Performing Table Joins](https://www.qgistutorials.com/en/docs/3/performing_table_joins.html)
-- [Performing Spatial Joins](https://www.qgistutorials.com/en/docs/3/performing_spatial_joins.html)
-- [Performing Spatial Queries](https://www.qgistutorials.com/en/docs/3/performing_spatial_queries.html)
-- [Creating Heatmaps](https://www.qgistutorials.com/en/docs/3/creating_heatmaps.html)
-
-## Skills Demonstrated
-
-- Loading data
-- Downloading public data from government websites
-- Reviewing attribute layers
-- Filtering data
-- Styling maps
-- Performing layer subtractions of raster data
-- Projecting spatial data for analysis
-- Selecting coordinate reference systems (CRS)
-- Performing spatial and table joins
-- Creating heatmaps using kernel density estimation
-- Performing spatial queries
-
-## Reflection
-
-As I completed these tutorials, the function of using a desktop GIS software became clearer. As a data science student with a background in mainly Python and R for GIS mapping, the built-in functionality and readability of QGIS made learning new types of analysis very fast and intuitive. During the heatmap creation tutorial, I started to better understand the need for projected CRS for analyzing distance measurements, and the difference between projected CRS and geographic CRS. I found the use of the processing toolbox very effective for geospatial computations. The most challenging part to me was being overwhelmed with options. While the tutorials are an effective resource for similar projects, I am unsure of all of the functionality of QGIS making it difficult to imagine new research questions and applications. With more practice with QGIS I will start to better learn what questions I can answer with it. I hope to use these skills to perform complex geospatial analysis more quickly than I normally do in Python for environmental applications including oceanography, seismology, and atmospheric science.
